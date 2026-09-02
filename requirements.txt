@@ -1,0 +1,7 @@
+# Core runtime. Python 3.10+ (dev/tested on 3.12).
+pandas>=2.0
+duckdb>=1.0          # only for the synthetic-schema tests + demo driver
+pgmpy>=1.0           # Bayesian network integration
+numpy>=1.24
+# medspaCy is added later, when the Llama/hybrid extractor is built:
+# medspacy>=1.0

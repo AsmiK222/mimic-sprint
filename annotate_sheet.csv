@@ -1,0 +1,13 @@
+hadm_id,disease,chest_text,findings
+24420677,chf_pulm_oedema,"bibasilar crackles,mild expiratory wheeze, decreased throughout.",crackle|Z07/Z08/Z15/Z16|y ; wheeze|unknown|y ; diminished|bilateral|y
+23330756,chf_pulm_oedema,bibasilar crackles,crackle|Z07/Z08/Z15/Z16|y
+26593792,chf_pulm_oedema,"No chest wall deformities, scoliosis or kyphosis. Resp were unlabored, no accessory muscle use. CTAB, no crackles, wheezes or rhonchi.",crackle|unknown|n ; wheeze|unknown|n ; rhonchi|unknown|n
+23873515,pneumonia,"tachypneic, on 3L o2, Diminished breath sounds on left, CTAB on right,",diminished|Z08/Z16|y ; clear|Z07/Z15|y
+29511147,chf_pulm_oedema,"No chest wall deformities, scoliosis or kyphosis. Resp were unlabored, no accessory muscle use. +bilateral crackles",crackle|bilateral|y
+22392943,chf_pulm_oedema,"unlabored respirations, decreased breath sounds bases, crackles bibasilarly, no wheezes/rhonchi",diminished|bilateral|y ; crackle|Z07/Z08/Z15/Z16|y ; wheeze|unknown|n ; rhonchi|unknown|n
+24171903,chf_pulm_oedema,"light rales in bases bilaterally, no wheezing or rhonchi",crackle|Z07/Z08/Z15/Z16|y ; wheeze|unknown|n ; rhonchi|unknown|n
+23016175,copd_exacerbation,Diffuse inspiratory and expiratory wheezes with prolonged expiratory phase,wheeze|unknown|y
+29275289,chf_pulm_oedema,"No chest wall deformities, scoliosis or kyphosis. Resp were unlabored, no accessory muscle use. Crackles and expiratory wheezes throughout bilateral lung fields, no rhonchi, no egophony",crackle|bilateral|y ; wheeze|bilateral|y ; rhonchi|unknown|n
+28145066,chf_pulm_oedema,"Coarse breath sounds and crackles noted, without use of accessory muscles",coarse_crackle|unknown|y
+20244946,pneumonia,"Bilateral crackles to halfway up lung fields. No wheezes, rhonchi or rales. No increased work of breathing.",crackle|bilateral|y ; wheeze|unknown|n ; rhonchi|unknown|n
+29880055,pneumonia,Clear to auscultation bilaterally,clear|bilateral|y

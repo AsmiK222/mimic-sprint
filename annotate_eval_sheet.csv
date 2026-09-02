@@ -1,0 +1,21 @@
+hadm_id,disease,chest_text,findings
+23440844,acute_bronchitis,"Diffuse expiratory wheeze b/l, good respiratory effort",wheeze|bilateral|y
+23110411,pneumonia,"Clear to auscultation bilaterally w/appropriate breath sounds appreciated in all fields. No wheezes, rhonchi or rales. Resonant to percussion",clear|bilateral|y ; wheeze|unknown|n ; rhonchi|unknown|n ; crackle|unknown|n
+21897611,pneumonia,"Coarse, late crackles at left base, otherwise clear with good air movement biaterally",coarse_crackle|Z08/Z16|y ; clear|unknown|y
+28349231,bronchiolitis,"high pitched end inspiratory wheezing in b/l apices R>L, coarse crackles in mid lung fields b/l",wheeze|bilateral|y ; coarse_crackle|bilateral|y
+24632367,tb,"Clear to auscultation bilaterally, no wheezes, rales, ronchi; however had blood in sputum by bedside (about ___ tsp blood in ___ Tb clear sputum)",clear|bilateral|y ; wheeze|unknown|n ; crackle|unknown|n ; rhonchi|unknown|n
+23852457,tb,"crackles L side. decr BS R side Heart: RRR, no m/r/g. nl s1 s2 Extr: no edema",crackle|Z08/Z16|y ; diminished|Z07/Z15|y
+23656400,bronchiolitis,"b/l ae no w/c/r GI: +bs, soft, NT, ND, no guarding or rebound ++ Distended abdomen MSK:no c/c/e 2+pulses",
+20768925,copd_exacerbation,faint wheezing b/l. Poor air movement. No crackles or ronchi,wheeze|bilateral|y ; diminished|bilateral|y ; crackle|unknown|n ; rhonchi|unknown|n
+26126775,tb,Difficult to appreciate crackle on R middle lung field. Good air movement bilaterally otherwise without wheezing,crackle|Z05|y ; wheeze|unknown|n
+28600404,acute_bronchitis,"Crackles at right base, wheezes at left lower lobe",crackle|Z07/Z15|y ; wheeze|Z08/Z16|y
+23463427,acute_bronchitis,"Coarse, bronchial breath sounds bilaterally, predominantly lower. Crackles bilaterally lung bases. No increased work of breathing",coarse_crackle|bilateral|y ; bronchial|bilateral|y
+22523569,tb,decreased breath sounds left lung base,diminished|Z08/Z16|y
+25200185,copd_exacerbation,expiratory wheezes throughout lung fields bilaterally,wheeze|bilateral|y
+29787975,asthma_exacerbation,"good airmovement throughout, expiratory wheeze audible from mouth (upper) but not appreciated over lung fields; no crackles. Cardio: RRR, soft heart sounds",wheeze|unknown|y ; crackle|unknown|n
+23045991,chf_pulm_oedema,"unlabored, rare bibasilar crackles",crackle|Z07/Z08/Z15/Z16|y
+28142694,bronchiolitis,"CTAB, no wheezing, rhonchi or crackles ___: RRR no MRG GI: Soft, NTND no HSM",clear|bilateral|y ; wheeze|unknown|n ; rhonchi|unknown|n ; crackle|unknown|n
+29538197,copd_exacerbation,Crackles at bilateral bases with scattered expiratory wheezes,crackle|Z07/Z08/Z15/Z16|y ; wheeze|unknown|y
+28600314,copd_exacerbation,Diffusely wheezy with moderately poor air movement. Not using accessory muscles,wheeze|bilateral|y ; diminished|bilateral|y
+23083317,acute_bronchitis,Expiratory wheezing noted bilaterally. No increased work of breathing; no crackles or rhonchi,wheeze|bilateral|y ; crackle|unknown|n ; rhonchi|unknown|n
+24532862,acute_bronchitis,"+ Cough and rhonchorous BS L>R, no wheezes or crackles appreciated",rhonchi|unknown|y ; wheeze|unknown|n ; crackle|unknown|n

@@ -1,0 +1,45 @@
+# ==========================================================================
+# MIMIC-DERIVED DATA — NEVER COMMIT (PhysioNet DUA: no redistribution to
+# non-credentialed parties). These are produced locally by the pipeline.
+# ==========================================================================
+*.csv
+*.csv.gz
+*.jsonl
+cohort.csv
+eval_set_100.csv
+gold.jsonl
+gold_blind.jsonl
+annotate_sheet.csv
+findings.jsonl
+extraction_meta.jsonl
+header_misses.log
+# regenerate locally and share deliberately; never auto-commit extracted stats
+DELIVERABLE.md
+mimic_data/
+*.duckdb
+*.parquet
+
+# ==========================================================================
+# Python / OS
+# ==========================================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.zip
+
+# ==========================================================================
+# Added in recheck: eval-set annotation sheet + LaTeX build artifacts
+# ==========================================================================
+annotate_eval_sheet.csv
+presentation/*.aux
+presentation/*.log
+presentation/*.nav
+presentation/*.out
+presentation/*.snm
+presentation/*.toc
+presentation/*.jpg
